@@ -2,7 +2,7 @@
 
 <a href="https://samuel-getachew.et/"><img src="assets/header.svg" width="100%" alt="Samuel Getachew. Building intelligent systems, creating useful products."></a>
 
-[Selected work](#selected-work) · [Experience](#experience) · [Writing](#writing) · [Portfolio](https://www.samuel-getachew.et/) · [LinkedIn](https://www.linkedin.com/in/samuel--getachew/)
+[Selected work](#user-content-selected-work) · [Experience](#user-content-experience) · [Writing](#user-content-writing) · [Portfolio](https://www.samuel-getachew.et/) · [LinkedIn](https://www.linkedin.com/in/samuel--getachew/)
 
 </div>
 
